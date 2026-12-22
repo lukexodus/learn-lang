@@ -1,0 +1,7 @@
+# Obsidian local UI state (per-machine, rewritten on every window change)
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/plugins
+
+# Editor / tool backups (*.bak-<timestamp>)
+*.bak-*
