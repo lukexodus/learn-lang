@@ -1,0 +1,686 @@
+## **Unit 9: Reading practice: i+1 graded sentences with furigana + pitch accent**
+
+### **1. Advance Organizer — From knowing Japanese to reading Japanese**
+
+You have reached the final unit of the Japanese sequence (U01–U09).
+
+Previously, you learned the components of Japanese:
+
+- ****U01–U04:**** Kana, mora timing, pitch accent, and foundational pronunciation.
+- ****U05–U08:**** Sentence structure, particles, verbs, adjectives, questions, past forms, and basic keigo.
+- ****U09 (this unit):**** Reading connected Japanese sentences and extracting meaning from context.
+
+The new skill is ****graded reading****: understanding sentences that contain mostly familiar vocabulary and grammar, with just enough contextual challenge to stretch your comprehension.
+
+By the end, you should be able to:
+
+1. Read short Japanese sentences without depending entirely on word-by-word translation.
+2. Use context to distinguish words with identical kana.
+3. Recognize familiar grammatical patterns inside connected text.
+4. Use furigana and pitch-accent notation as pronunciation references.
+5. Transfer your reading strategies to unfamiliar everyday contexts.
+
+****Prerequisite reminder:**** You already know the building blocks. This unit does not introduce another verb conjugation, particle, or sentence-ending pattern. It teaches you how to combine your existing knowledge while reading.
+
+---
+
+### **2. Entry Prequestion — Predict before reading**
+
+> [!question] Entry challenge
+> Consider these two words:
+>
+> - おばさん
+> - おばあさん
+>
+> Both refer to female family members or relatives, but they do not mean the same thing.
+>
+> Before reading further:
+>
+> 1. What changes when you add one extra vowel mora?
+> 2. Why is the difference important even though the two words look almost identical?
+> 3. Predict how ignoring mora timing could affect your understanding of a Japanese sentence.
+
+> [!check]- Answer & Why
+>
+> - おばさん means aunt or middle-aged woman.
+> - おばあさん means grandmother or elderly woman.
+>
+> The difference is vowel duration: おばあさん contains a long あ sound.
+>
+> Mora timing matters because Japanese distinguishes words using sound length. An extra mora is not decorative; it can change the lexical identity of a word.
+>
+> This principle extends to reading: recognizing the written form accurately is the first step toward understanding the sentence.
+
+---
+
+### **3. Concrete introduction — Reading through context**
+
+Reading Japanese is not simply translating each word independently.
+
+Consider a weather report:
+
+****Sentence 1****
+
+今日（きょう）[1]は雨（あめ）[1]が降（ふ）っています。
+
+****Translation:**** It is raining today.
+
+| Word | Word type | Morphology details | Meaning |
+| --- | --- | --- | --- |
+| 今日（きょう）[1] | Noun / time expression | Pitch [1] | Today |
+| は | Particle | Topic marker | As for |
+| 雨（あめ）[1] | Noun | Pitch [1] | Rain |
+| が | Particle | Subject marker | Subject marker |
+| 降（ふ）っています | Verb | 降る → 降っている; progressive polite form | Is falling |
+
+****Reading insight:**** The context of weather tells you that 雨 means rain rather than candy. You do not need to understand every word in isolation to establish the sentence's meaning.
+
+Now compare it with a different context.
+
+****Sentence 2****
+
+私（わたし）[0]は飴（あめ）[0]を買（か）いました。
+
+****Translation:**** I bought candy.
+
+| Word | Word type | Morphology details | Meaning |
+| --- | --- | --- | --- |
+| 私（わたし）[0] | Pronoun | Pitch [0] | I |
+| は | Particle | Topic marker | As for |
+| 飴（あめ）[0] | Noun | Pitch [0] | Candy |
+| を | Particle | Object marker | Object marker |
+| 買（か）いました | Verb | 買う → 買いました; past polite | Bought |
+
+****Reading insight:**** あめ can represent different words. The kanji and sentence context help distinguish them. Pitch accent provides another pronunciation clue.
+
+#### **Consolidation — Compare your prediction**
+
+> [!question] Revisit the entry challenge
+> How does the distinction between おばさん and おばあさん relate to the distinction between 雨（あめ） and 飴（あめ）?
+>
+> Identify which relies on mora length and which relies on lexical pitch accent.
+
+> [!check]- Answer & Why
+> ****おばさん / おばあさん:**** The distinction is mora length. おばあさん contains an additional vowel mora.
+>
+> ****雨 / 飴:**** The kana and mora count are identical, but their conventional Tokyo pitch-accent patterns differ.
+>
+> - 雨（あめ）[1]
+> - 飴（あめ）[0]
+>
+> The important distinction is that mora timing and pitch accent are separate features. Neither should be confused with the other.
+
+---
+
+### **4. Representational breakdown — The reading process**
+
+A useful way to approach a Japanese sentence is to separate three layers:
+
+****Layer 1 — Written representation****
+
+# **私（わたし）は本（ほん）を読（よ）みました。**
+
+Recognize the words and their readings.
+
+---
+
+****Layer 2 — Grammatical structure****
+
+私（わたし）[0] + は
+
+Topic
+
+本（ほん）[1] + を
+
+Object
+
+読（よ）みました
+
+Past polite verb
+
+---
+
+****Layer 3 — Meaning****
+
+I read a book.
+
+The structural relationship is:
+
+`TOPIC → OBJECT → ACTION`
+
+This is a useful reading shortcut, not a universal Japanese sentence template. Japanese can omit understood subjects and objects, rearrange elements for emphasis, and use different sentence structures.
+
+****Pitch notation reminder****
+
+| Notation | Meaning |
+| --- | --- |
+| [0] | Heiban: no initial drop within the word |
+| [1] | Atamadaka: drop after the first mora |
+| [2], [3], etc. | Drop after the numbered mora |
+
+These numbers describe Tokyo pitch-accent patterns, not syllable stress or pronunciation difficulty.
+
+---
+
+### **5. Graded reading progression**
+
+The following sentences recycle familiar grammar and vocabulary. Each adds a small reading challenge rather than introducing a new grammatical system.
+
+#### **Sentence 3 — Familiar action and object**
+
+昨日（きのう）[0]、友達（ともだち）[0]と映画（えいが）[0]を見（み）ました。
+
+****Translation:**** Yesterday, I watched a movie with a friend.
+
+| Word | Word type | Morphology details | Meaning |
+| --- | --- | --- | --- |
+| 昨日（きのう）[0] | Time expression | Pitch [0] | Yesterday |
+| 友達（ともだち）[0] | Noun | Pitch [0] | Friend |
+| と | Particle | Accompaniment | With |
+| 映画（えいが）[0] | Noun | Pitch [0] | Movie |
+| を | Particle | Object marker | Object marker |
+| 見（み）ました | Verb | 見る → 見ました; past polite | Watched / saw |
+
+****Reading strategy:**** Identify the time expression first, then the accompanying person, object, and action. You can reconstruct the event without translating every particle separately.
+
+#### **Sentence 4 — Describing something**
+
+この店（みせ）[2]の料理（りょうり）[1]はとてもおいしいです。
+
+****Translation:**** The food at this shop is very delicious.
+
+| Word | Word type | Morphology details | Meaning |
+| --- | --- | --- | --- |
+| この | Demonstrative | Modifies the following noun | This |
+| 店（みせ）[2] | Noun | Pitch [2] | Shop |
+| の | Particle | Possessive / association | Of / at |
+| 料理（りょうり）[1] | Noun | Pitch [1] | Food / cuisine |
+| は | Particle | Topic marker | As for |
+| とても | Adverb | Degree modifier | Very |
+| おいしい | Adjective | -い adjective; present affirmative | Delicious |
+| です | Copula | Polite ending | Is |
+
+****Reading strategy:**** の connects 店 and 料理. The food belongs to or is associated with the shop. The sentence's main description is おいしいです.
+
+#### **Sentence 5 — Connecting actions**
+
+朝（あさ）[1]、コーヒーを飲（の）んで、新聞（しんぶん）[0]を読（よ）みました。
+
+****Translation:**** In the morning, I drank coffee and read the newspaper.
+
+| Word | Word type | Morphology details | Meaning |
+| --- | --- | --- | --- |
+| 朝（あさ）[1] | Time expression | Pitch [1] | Morning |
+| コーヒー [3] | Noun | Katakana; long vowels; 4 morae | Coffee |
+| を | Particle | Object marker | Object marker |
+| 飲（の）んで | Verb | 飲む → 飲んで; -て form | Drinking / and drank |
+| 新聞（しんぶん）[0] | Noun | Pitch [0] | Newspaper |
+| を | Particle | Object marker | Object marker |
+| 読（よ）みました | Verb | 読む → 読みました; past polite | Read |
+
+****Reading strategy:**** The -て form links actions. The final verb carries the past polite ending, and the earlier action is connected to it.
+
+#### **Checkpoint 1 — Context and structure**
+
+> [!question] Test your reading
+> Consider these three distinctions:
+>
+> 1. In Sentence 3, what does と tell you about 友達?
+> 2. In Sentence 4, what relationship does の express?
+> 3. In Sentence 5, why is 飲んで not the final past-tense verb?
+
+> [!check]- Answer & Why
+>
+> 1. と marks the friend as the person accompanying the speaker.
+> 2. の connects the shop and its food.
+> 3. 飲んで is the linking form. 読みました supplies the final past polite predicate.
+>
+> These are previously mastered structures. The new skill is identifying them efficiently inside a complete sentence.
+
+#### **Sentence 6 — Asking about an experience**
+
+週末（しゅうまつ）[0]はどこで買（か）い物（もの）をしましたか。
+
+****Translation:**** Where did you go shopping on the weekend?
+
+| Word | Word type | Morphology details | Meaning |
+| --- | --- | --- | --- |
+| 週末（しゅうまつ）[0] | Time expression | Pitch [0] | Weekend |
+| は | Particle | Topic marker | As for |
+| どこ | Question word | Place question | Where |
+| で | Particle | Place of action | At / in |
+| 買（か）い物（もの） | Noun | Compound; shopping | Shopping |
+| を | Particle | Object marker | Object marker |
+| しました | Verb | する → しました; past polite | Did |
+| か | Particle | Question marker | Question marker |
+
+****Reading strategy:**** どこ asks for a place, while で identifies the location where an action takes place. The final か indicates a question.
+
+#### **Sentence 7 — Progressive action**
+
+妹（いもうと）[4]は部屋（へや）[2]で音楽（おんがく）[1]を聞（き）いています。
+
+****Translation:**** My younger sister is listening to music in her room.
+
+| Word | Word type | Morphology details | Meaning |
+| --- | --- | --- | --- |
+| 妹（いもうと）[4] | Noun | Pitch [4] | Younger sister |
+| は | Particle | Topic marker | As for |
+| 部屋（へや）[2] | Noun | Pitch [2] | Room |
+| で | Particle | Place of action | In / at |
+| 音楽（おんがく）[1] | Noun | Pitch [1] | Music |
+| を | Particle | Object marker | Object marker |
+| 聞（き）いています | Verb | 聞く → 聞いている → 聞いています; progressive polite | Is listening |
+
+****Reading strategy:**** ています indicates an ongoing action here. The location and object are already established by で and を.
+
+#### **Sentence 8 — Natural polite expression**
+
+先生（せんせい）[3]に資料（しりょう）[1]を見（み）ていただきました。
+
+****Translation:**** I had the teacher look at the materials for me.
+
+| Word | Word type | Morphology details | Meaning |
+| --- | --- | --- | --- |
+| 先生（せんせい）[3] | Noun / honorific reference | Pitch [3] | Teacher |
+| に | Particle | Person performing the favor | By / from |
+| 資料（しりょう）[1] | Noun | Pitch [1] | Materials / documents |
+| を | Particle | Object marker | Object marker |
+| 見（み）て | Verb | 見る → 見て; -て form | Look / see |
+| いただきました | Auxiliary verb | いただく → いただきました; humble receiving expression, past polite | Received the favor of |
+
+****Reading strategy:**** This sentence recycles your basic keigo knowledge. 〜ていただく expresses receiving a favor from someone. The teacher performs the action, and the speaker receives the benefit.
+
+---
+
+### **6. Checkpoint 2 — Reading without translating every word**
+
+> [!question] Infer the meaning
+> Read the following sentence:
+>
+> 母（はは）[1]はスーパーで野菜（やさい）[0]を買（か）って、家（いえ）[2]で料理（りょうり）[1]をしました。
+>
+> Answer:
+>
+> 1. Where did the shopping take place?
+> 2. Where did the cooking take place?
+> 3. Which verb connects the two actions?
+> 4. Which action happened last?
+
+> [!check]- Answer & Why
+>
+> 1. スーパーで — at the supermarket.
+> 2. 家で — at home.
+> 3. 買って — the -て form of 買う.
+> 4. 料理をしました — cooked.
+>
+> The sentence presents two connected actions. The first verb uses the -て form, and the final verb establishes the completed action sequence.
+>
+> Notice that you can answer all four questions by identifying particles and verb forms without translating the sentence word by word.
+
+---
+
+### **7. Abstract rule — The i+1 reading principle**
+
+Now that you have encountered complete examples, we can formalize the reading method.
+
+****What does i+1 mean?****
+
+- ****i**** represents what you already know.
+- ****+1**** represents one manageable new challenge.
+- A graded sentence combines familiar vocabulary and grammar with a small amount of new difficulty.
+
+For example:
+
+| Reading element | Familiar knowledge | Reading challenge |
+| --- | --- | --- |
+| 今日、雨が降っています。 | Time, particles, verbs | Distinguishing 雨 from other あめ words |
+| 昨日、友達と映画を見ました。 | Past polite verbs, と, を | Reconstructing a complete event |
+| 先生に資料を見ていただきました。 | -て form, keigo | Understanding the relationship between giver and receiver |
+
+****The abstract rule:****
+
+When reading a Japanese sentence:
+
+1. Recognize the written words and their readings.
+2. Identify particles and their grammatical relationships.
+3. Locate the main predicate and recognize its form.
+4. Use surrounding words and the situation to infer meaning.
+5. Verify pronunciation through mora timing and pitch accent.
+
+#### **Boundary conditions — When this method works and when it needs adjustment**
+
+| Situation | Reading approach | Why |
+| --- | --- | --- |
+| Familiar grammar and vocabulary | Read directly | Context supports comprehension |
+| Unfamiliar kanji with furigana | Use the reading mark | Furigana supplies pronunciation |
+| Ambiguous kana words | Examine kanji and context | Sound alone may not distinguish meaning |
+| Long sentences | Divide into grammatical chunks | Reduces working-memory demands |
+| Unfamiliar grammar | Identify known elements first | Do not force an unsupported interpretation |
+| Unfamiliar cultural expression | Use broader context or reference material | Grammar alone may not explain cultural meaning |
+
+****Important limitation:**** Furigana tells you how to read a word, not necessarily what the word means. Pitch accent describes pronunciation, not grammatical function. Context helps interpret meaning, but it cannot guarantee the correct interpretation when essential information is missing.
+
+---
+
+### **8. Faded examples — Complete the structure**
+
+The following examples gradually remove support. Try filling in the missing information before opening the answers.
+
+****Example A — Partially completed****
+
+私は図書館（としょかん）[2]で本を＿＿＿＿。
+
+- Intended meaning: I read a book at the library.
+- Required form: Past polite form of 読む.
+
+> [!check]- Answer & Why
+> 読みました
+>
+> Complete sentence:
+>
+> 私（わたし）[0]は図書館（としょかん）[2]で本（ほん）[1]を読（よ）みました。
+>
+> 読みました is the past polite form. The particle で marks the place where reading takes place.
+
+****Example B — Less support****
+
+Complete the sentence with the appropriate particle.
+
+駅（えき）[1]＿＿友達（ともだち）[0]に会（あ）いました。
+
+Intended meaning: I met a friend at the station.
+
+> [!check]- Answer & Why
+> 駅で友達に会いました。
+>
+> で marks the location of the action. に identifies the person encountered.
+
+****Example C — Infer without translation****
+
+昨日（きのう）[0]、雨（あめ）[1]だったので、家（いえ）[2]にいました。
+
+What does the speaker imply about yesterday's weather and their location?
+
+> [!check]- Answer & Why
+> It was raining yesterday, so the speaker stayed home.
+>
+> 雨だった indicates that it was rainy. ので connects the reason to the result. This is a familiar causal expression, not a new grammar lesson.
+
+---
+
+### **9. Contrast set — Cross-unit interleaving**
+
+Reading practice becomes more reliable when you distinguish similar-looking forms and reconnect them to previously learned grammar.
+
+#### **Contrast 1 — Noun versus action**
+
+| Form | Meaning | Identifying feature |
+| --- | --- | --- |
+| 本を読（よ）みました | Read a book | Past polite verb |
+| 本を読（よ）んでいます | Is reading a book | Progressive polite verb |
+
+> [!question] Extract the differentiating feature
+> Which verb ending tells you that the action is presented as ongoing rather than simply completed?
+
+> [!check]- Answer & Why
+> 〜んでいます indicates the progressive form here. 〜みました is the past polite form.
+>
+> The distinction comes from the previously mastered verb conjugation system, not from a new reading rule.
+
+#### **Contrast 2 — Location versus destination**
+
+| Form | Meaning | Particle function |
+| --- | --- | --- |
+| 学校（がっこう）[0]で勉強（べんきょう）します | Study at school | で: location of action |
+| 学校（がっこう）[0]に行（い）きます | Go to school | に: destination |
+
+> [!question] Extract the differentiating feature
+> Why does 学校 take で in the first sentence but に in the second?
+
+> [!check]- Answer & Why
+> で identifies where an activity occurs. に identifies the destination of movement.
+>
+> The noun remains the same. Its grammatical relationship to the verb changes.
+
+#### **Contrast 3 — Mora timing versus pitch accent**
+
+| Form | Feature | What changes? |
+| --- | --- | --- |
+| おばさん | Three morae | Shorter vowel sequence |
+| おばあさん | Four morae | Additional vowel mora |
+| 雨（あめ）[1] | Two morae | Pitch pattern |
+| 飴（あめ）[0] | Two morae | Different pitch pattern |
+
+> [!question] Extract the differentiating feature
+> Which contrast involves a different number of morae, and which involves the same number of morae but different pitch?
+
+> [!check]- Answer & Why
+>
+> - おばさん / おばあさん: different mora counts.
+> - 雨 / 飴: same mora count, different Tokyo pitch-accent patterns.
+>
+> Both are important to accurate reading aloud. Do not treat vowel duration and pitch as interchangeable.
+
+---
+
+### **10. Misconception check**
+
+****Misconception 1: Furigana makes kanji comprehension unnecessary.****
+
+> [!question] Predict the error
+> If you see 雨（あめ）[1], does knowing its pronunciation automatically tell you whether the word means rain or candy?
+
+> [!check]- Correction
+> No. Furigana provides pronunciation, not semantic identity.
+>
+> The kanji 雨 identifies rain, while 飴 identifies candy. Context and written representation work together.
+
+****Misconception 2: A sentence must be translated word by word to be understood.****
+
+> [!question] Predict the error
+> If you recognize the topic, object, particles, and final verb, can you often understand the overall sentence without translating every word independently?
+
+> [!check]- Correction
+> Yes. Japanese particles encode relationships between sentence elements.
+>
+> For example, identifying は, を, and the final verb often reveals who or what the sentence concerns, what is acted upon, and what happened.
+>
+> This does not mean every sentence can be understood without vocabulary knowledge. It means grammatical structure reduces the amount of isolated translation you need.
+
+---
+
+### **11. Unassisted reading practice**
+
+Now attempt these without looking at the earlier explanations.
+
+For each sentence:
+
+- Read the Japanese.
+- Identify the important grammatical relationships.
+- Infer the meaning.
+- Pay attention to the pronunciation marks.
+
+#### **Practice 1 — Everyday activity**
+
+友達（ともだち）[0]とカフェでコーヒーを飲（の）みました。
+
+> [!question] Your task
+>
+> 1. What did the speaker drink?
+> 2. Who accompanied the speaker?
+> 3. Where did the action happen?
+> 4. Identify the verb's form.
+
+> [!check]- Answer & Why
+>
+> - Object: コーヒー.
+> - Companion: 友達.
+> - Location: カフェ.
+> - Verb: 飲みました, past polite form.
+>
+> The sentence means: I drank coffee at a café with a friend.
+>
+> と marks accompaniment, で marks the action's location, and を marks the object.
+
+#### **Practice 2 — Distinguishing meaning**
+
+天気予報（てんきよほう）[3]によると、明日（あした）[0]は雨（あめ）[1]です。
+
+> [!question] Your task
+>
+> 1. What is being reported?
+> 2. Which meaning of あめ is intended?
+> 3. What contextual clue supports your answer?
+
+> [!check]- Answer & Why
+> The sentence means: According to the weather forecast, it will rain tomorrow.
+>
+> 雨 means rain. 天気予報 provides the weather context, so 飴 (candy) is not the intended interpretation.
+
+#### **Practice 3 — Natural register**
+
+部長（ぶちょう）[0]に報告書（ほうこくしょ）[4]を確認（かくにん）していただきました。
+
+> [!question] Your task
+>
+> 1. Who checked the report?
+> 2. Who benefited from the checking?
+> 3. Identify the expression that signals receiving a favor.
+
+> [!check]- Answer & Why
+>
+> - The department head checked the report.
+> - The speaker benefited from the action.
+> - 〜ていただきました expresses receiving a favor.
+>
+> The sentence means: I had the department head check the report for me.
+>
+> This connects reading comprehension with your previously mastered keigo patterns.
+
+---
+
+### **12. Exit Production Gate — Demonstrate transfer**
+
+This final assessment requires production, discrimination, transfer, and cross-unit synthesis.
+
+Do not simply recognize the answers. Construct your own responses before opening the explanations.
+
+#### **Gate A — Production**
+
+> [!question] Produce a new sentence
+> Write one natural Japanese sentence expressing:
+>
+> "Yesterday, I read a newspaper at home."
+>
+> Requirements:
+>
+> - Use 昨日.
+> - Use 家 with the appropriate location particle.
+> - Use 新聞 as the object.
+> - Use the past polite form of 読む.
+>
+> Do not copy a previous sentence.
+
+> [!check]- Answer & Why
+> 昨日（きのう）[0]、家（いえ）[2]で新聞（しんぶん）[0]を読（よ）みました。
+>
+> Why it works:
+>
+> - 昨日 establishes the time.
+> - で identifies where the action happened.
+> - を marks the newspaper as the object.
+> - 読みました expresses the completed action politely.
+>
+> Other natural word orders are possible as long as the grammatical relationships remain clear.
+
+#### **Gate B — Discrimination**
+
+> [!question] Identify the correct interpretation
+> Consider:
+>
+> A. 雨（あめ）[1]が降（ふ）っています。
+>
+> B. 飴（あめ）[0]が降（ふ）っています。
+>
+> Which sentence is appropriate for describing rainfall?
+>
+> Explain the flaw in the other sentence.
+
+> [!check]- Answer & Why
+> ****A is correct.****
+>
+> 雨 means rain, so 雨が降っています means It is raining.
+>
+> B literally suggests that candy is falling. Although it is grammatically structured like a sentence, its meaning is unusual in an ordinary weather report.
+>
+> This tests both lexical discrimination and contextual interpretation.
+
+#### **Gate C — Transfer**
+
+> [!question] Apply the reading method to a new context
+> Imagine you are reading a short message about someone's daily routine:
+>
+> 毎朝（まいあさ）[0]、母（はは）[1]は新聞（しんぶん）[0]を読（よ）んでから、コーヒーを飲（の）みます。
+>
+> Answer:
+>
+> 1. What does the mother do first?
+> 2. What does she do afterward?
+> 3. Which expression establishes the order of events?
+> 4. Is the sentence describing a one-time past event or a habitual routine?
+
+> [!check]- Answer & Why
+>
+> 1. She reads the newspaper first.
+> 2. She drinks coffee afterward.
+> 3. 〜てから indicates that the following action happens after the preceding action.
+> 4. It describes a habitual routine, supported by 毎朝 and the present polite verb 飲みます.
+>
+> The sentence means: Every morning, my mother reads the newspaper and then drinks coffee.
+>
+> You have transferred your reading strategy to a new sentence with a familiar grammatical relationship.
+
+#### **Gate D — Cross-unit synthesis**
+
+> [!question] Connect reading to earlier grammar
+> Construct a Japanese sentence expressing:
+>
+> "I went to the library and borrowed a book."
+>
+> Your sentence must:
+>
+> - Use 図書館 as the destination.
+> - Use the -て form to connect the actions.
+> - End with a past polite verb.
+>
+> After constructing it, identify the particle marking the destination and the verb connecting the actions.
+
+> [!check]- Answer & Why
+> 私（わたし）[0]は図書館（としょかん）[2]に行（い）って、本（ほん）[1]を借（か）りました。
+>
+> Meaning: I went to the library and borrowed a book.
+>
+> - に marks 図書館 as the destination.
+> - 行って is the -て form connecting the two actions.
+> - 借りました is the past polite form.
+>
+> This synthesizes destination particles, -て connections, object marking, and past polite verbs into one coherent sentence.
+
+---
+
+### **13. Unit Summary — What you can now do**
+
+| Competency | Expected ability |
+| --- | --- |
+| Written recognition | Recognize familiar kanji and kana with furigana support |
+| Contextual reading | Infer intended meanings from surrounding information |
+| Grammar recognition | Identify particles and familiar verb forms |
+| Connected reading | Understand multiple actions in one sentence |
+| Pronunciation awareness | Distinguish mora timing and pitch accent |
+| Natural register | Interpret familiar polite and keigo expressions |
+| Independent comprehension | Read short everyday passages with limited assistance |
+
+****Final principle:**** Japanese reading is an integration skill. Kana and kanji represent words, particles establish relationships, conjugations express grammatical information, and context brings everything together.
+
+You have progressed from learning individual components to interpreting complete messages. Continue gradually reducing your dependence on furigana, while retaining pitch-accent references as a pronunciation aid.

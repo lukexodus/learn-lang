@@ -1,0 +1,88 @@
+---
+deck: Languages::Japanese
+tags: [braid, ja, u5]
+status: draft
+---
+
+<!-- audio: back ja-JP | 毎朝コーヒーを飲みます -->
+Q: [ja / Verbs in - form; Adjectives: - vs -, past/negative forms] Convert 飲む into polite non-past form in: 毎朝コーヒーを飲みます。
+A: 飲みます（のみます）[0] — Drink every morning.
+Extra: Godan: む → み + ます. The polite non-past form can express habitual or future actions.
+
+---
+
+<!-- audio: back ja-JP | 帰ります -->
+Q: [ja / Verbs in - form; Adjectives: - vs -, past/negative forms] Why does 帰る become 帰ります rather than 帰ます?
+A: 帰ります（かえります）[0] — Return / go home.
+Extra: 帰る is a godan verb, not an ichidan verb. Not every verb ending in る drops that ending.
+
+---
+
+<!-- audio: back ja-JP | 来ます -->
+Q: [ja / Verbs in - form; Adjectives: - vs -, past/negative forms] Convert the irregular dictionary-form verb 来る into polite non-past form.
+A: 来ます（きます）[1] — Come.
+Extra: 来る（くる） is irregular. Its reading also changes from くる to きます.
+
+---
+
+<!-- audio: back ja-JP | 毎日読みます -->
+Q: [ja / Verbs in - form; Adjectives: - vs -, past/negative forms] Express "I read every day" using 読む in polite Japanese.
+A: 毎日読みます（まいにち よみます）[0] — I read every day.
+Extra: 読む is godan: む → み + ます.
+
+---
+
+<!-- audio: front ja-JP | 毎朝コーヒーを飲みます -->
+Q: [ja / Verbs in - form; Adjectives: - vs -, past/negative forms] Listen and identify the verb form: 毎朝コーヒーを飲みます。
+A: 飲みます（のみます）[0] — Drink every morning.
+Extra: Four morae in 飲みます: の・み・ま・す. The extra morae result from morphology, not vowel lengthening.
+
+---
+
+<!-- audio: back ja-JP | きれいではありません -->
+Q: [ja / Verbs in - form; Adjectives: - vs -, past/negative forms] Classify きれい and produce its polite negative form.
+A: -な adjective: きれいではありません（きれいではありません）[0] — Is not beautiful / clean.
+Extra: Despite ending in い, きれい is a -な adjective. Do not produce きれくないです.
+
+---
+
+<!-- audio: back ja-JP | 暑くなかったです -->
+Q: [ja / Verbs in - form; Adjectives: - vs -, past/negative forms] Express "It was not hot" using 暑い.
+A: 暑くなかったです（あつくなかったです）[2] — It was not hot.
+Extra: -い adjective past negative: replace final い with くなかった.
+
+---
+
+<!-- audio: back ja-JP | 静かでした -->
+Q: [ja / Verbs in - form; Adjectives: - vs -, past/negative forms] Express "It was quiet" using 静か.
+A: 静かでした（しずかでした）[0] — It was quiet.
+Extra: -な adjectives remain unchanged; でした carries the past meaning.
+
+---
+
+<!-- audio: front ja-JP | おばさん おばあさん -->
+Q: [ja / Verbs in - form; Adjectives: - vs -, past/negative forms] Discriminate the two spoken words: おばさん and おばあさん. What distinguishes their meanings?
+A: おばさん（おばさん）[2] — Aunt / middle-aged woman.
+おばあさん（おばあさん）[2] — Grandmother / elderly woman.
+Extra: The second word has one additional あ mora. Vowel length can distinguish word identity.
+
+---
+
+<!-- audio: back ja-JP | 二人 -->
+Q: [ja / Verbs in - form; Adjectives: - vs -, past/negative forms] Produce the Japanese counter expression for two people.
+A: 二人（ふたり）[0] — Two people.
+Extra: The readings for one and two people are irregular: ひとり and ふたり.
+
+---
+
+<!-- audio: front ja-JP | いっぽん -->
+Q: [ja / Verbs in - form; Adjectives: - vs -, past/negative forms] Listen to いっぽん. Identify the number-counter expression and explain the sound feature that distinguishes it from an incorrect mechanical reading.
+A: 一本（いっぽん）[0] — One long cylindrical object.
+Extra: 本 changes pronunciation according to the number. Small っ represents a separate mora of consonant closure.
+
+---
+
+<!-- audio: back ja-JP | 八本 -->
+Q: [ja / Verbs in - form; Adjectives: - vs -, past/negative forms] Produce the counter expression for eight bottles using 本.
+A: 八本（はっぽん）[0] — Eight bottles / eight long cylindrical objects.
+Extra: Eight triggers gemination and the ぽん pronunciation. Do not mechanically combine はち + ほん.
